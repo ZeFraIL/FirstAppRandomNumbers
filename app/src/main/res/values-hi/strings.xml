@@ -1,0 +1,13 @@
+<resources>
+    <string name="number_not_found">नंबर नहीं मिला</string>
+    <string name="click_for_new_number">नए नंबर के लिए क्लिक करें</string>
+    <string name="number_is">संख्या=</string>
+    <string name="positive_number">सकारात्मक संख्या</string>
+    <string name="negative_number">ऋणात्मक संख्या</string>
+    <string name="zero">शून्य</string>
+    <string name="back">वापस</string>
+    <string name="dont_know">मुझे नहीं पता</string>
+    <string name="range_is">सीमा: [%1$d, +%2$d]</string>
+    <string name="go_to_test">परीक्षण गतिविधि पर जाएं</string>
+    <string name="invalid_number">अमान्य या गायब संख्या</string>
+</resources>

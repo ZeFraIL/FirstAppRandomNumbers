@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FirstAppRandomNumbers</string>
+    <string name="number_not_found">Number not found</string>
+    <string name="click_for_new_number">Click for new number</string>
+    <string name="click_for_test" translatable="false">Click for test</string>
+    <string name="number_is">Number=</string>
+    <string name="positive_number">Positive number</string>
+    <string name="negative_number">Negative number</string>
+    <string name="zero">Zero</string>
+    <string name="back">Back</string>
+    <string name="dont_know">I don\'t know</string>
+    <string name="range_is">Range: [%1$d, +%2$d]</string>
+    <string name="go_to_test">Go to test activity</string>
+    <string name="invalid_number">Invalid or missing number</string>
+</resources>

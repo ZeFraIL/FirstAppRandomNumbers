@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#DCD2B6"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/ivPic"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="40dp"
+        android:visibility="invisible"
+        android:src="@drawable/zero" />
+
+    <TextView
+        android:id="@+id/tvNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/number_not_found"
+        android:textColor="#000000"
+        android:background="#CCF2EF"
+        android:padding="7dp"
+        android:layout_marginBottom="50dp"
+        android:textSize="40dp"/>
+
+    <TextView
+        android:id="@+id/tvRange"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/range_is"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:layout_marginBottom="5dp" />
+
+    <SeekBar
+        android:id="@+id/sbRange"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:min="9"
+        android:max="9999"
+        android:layout_margin="20dp"/>
+
+
+    <Button
+        android:id="@+id/bMakeNumber"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:text="@string/click_for_new_number"
+        android:textSize="20dp"
+        android:padding="7dp"/>
+
+    <Button
+        android:id="@+id/bGoTest"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:text="@string/go_to_test"
+        android:textSize="20dp"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#ADE7EF"
+        android:textColor="#000000"
+        android:padding="7dp"/>
+
+</LinearLayout>
